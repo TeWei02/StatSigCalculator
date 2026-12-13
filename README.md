@@ -1,4 +1,8 @@
-# StatSigCalculator
+<div align="center">
+
+<img src="assets/banner.svg" alt="StatSigCalculator" width="100%"/>
+
+</div>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) — A/B Test Statistical Significance & Sample Size Calculator
 

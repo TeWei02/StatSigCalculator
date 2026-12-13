@@ -1,6 +1,11 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="StatSigCalculator" width="100%"/>
+
+</div>
+
 **Language:** [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md)
 
-# StatSigCalculator — A/B Test Statistical Significance & Sample Size Calculator
 
 
 [![Live](https://img.shields.io/badge/Live-tewei02.github.io%2FStatSigCalculator-6366f1?logo=github)](https://tewei02.github.io/StatSigCalculator/)
